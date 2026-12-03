@@ -1,7 +1,7 @@
 {
-  "version": "5.2.9",
-  "notes": "Facturi și Facturi emise au aceeași așezare: filtrele, căutarea și butonul Factură nouă stau în aceleași locuri. Coloana Observații apare și în Compact.\nDetaliile unei facturi emise arată clar suma încasată, restul de încasat și istoricul încasărilor.\nÎn Arhivă, lista arată starea fiecărui document și istoricul trimiterilor, iar PDF-ul se deschide pe tot ecranul.\nLa asocierea plăților din Registru cu o factură, apar întâi plățile de după data facturii; cele anterioare apar doar dacă menționează furnizorul.\nSituația casieriei este mai compactă și are culori mai clare.\nText și butoane de dimensiuni unitare pe toate paginile, bare și meniuri din sticlă mată, iar modul întunecat folosește un gri neutru. Calendarul nu mai derulează orizontal, iar notificările se văd și în modul luminos.",
-  "download_url": "https://github.com/cosminalex61/registru-casa/releases/download/v5.2.9/RegistruCasa.zip",
-  "sha256": "bbebb9b06713c6d969f9192faa38ff300381d48c936f0ac448882e3510f4600b",
+  "version": "5.3.0",
+  "notes": "Aspect nou al ferestrei: meniul lateral din sticlă translucidă, cu soldul casei și evoluția lui pe ultimele 14 zile, butoane mai clare și ferestre cu colțuri sobre.\nÎn De rezolvat, Detalii deschide cazul într-o fereastră separată, cu toate informațiile și acțiunile lui.\nRapoarte: Salvează PDF deschide fereastra de salvare și scrie fișierul ales. Exportul CSV din Registru funcționează din nou.\nRegistrul de casă în PDF are un aspect mai curat: linii fine, totaluri aliniate și numărul paginii în subsol.\nCăutarea Ctrl+K se deschide fără întârziere și poate căuta separat în comenzi sau în înregistrări.\nCâmpul de perioadă din Registru și calendarul lui funcționează corect; meniurile și calendarul se deschid din butonul apăsat.\nNotificările apar din sticlă deschisă, cu o animație discretă; panoul de semnare are detaliile documentului grupate mai clar.",
+  "download_url": "https://github.com/cosminalex61/registru-casa/releases/download/v5.3.0/RegistruCasa.zip",
+  "sha256": "92d74c6bf1a3f59510c11967b74f797438c481fc527fd1a950ebbee6a16fb1d3",
   "mandatory": false
 }
