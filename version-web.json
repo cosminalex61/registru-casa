@@ -1,7 +1,7 @@
 {
-  "version": "5.3.0",
-  "notes": "Aspect nou al ferestrei: meniul lateral din sticlă translucidă, cu soldul casei și evoluția lui pe ultimele 14 zile, butoane mai clare și ferestre cu colțuri sobre.\nÎn De rezolvat, Detalii deschide cazul într-o fereastră separată, cu toate informațiile și acțiunile lui.\nRapoarte: Salvează PDF deschide fereastra de salvare și scrie fișierul ales. Exportul CSV din Registru funcționează din nou.\nRegistrul de casă în PDF are un aspect mai curat: linii fine, totaluri aliniate și numărul paginii în subsol.\nCăutarea Ctrl+K se deschide fără întârziere și poate căuta separat în comenzi sau în înregistrări.\nCâmpul de perioadă din Registru și calendarul lui funcționează corect; meniurile și calendarul se deschid din butonul apăsat.\nNotificările apar din sticlă deschisă, cu o animație discretă; panoul de semnare are detaliile documentului grupate mai clar.",
-  "download_url": "https://github.com/cosminalex61/registru-casa/releases/download/v5.3.0/RegistruCasa.zip",
-  "sha256": "92d74c6bf1a3f59510c11967b74f797438c481fc527fd1a950ebbee6a16fb1d3",
+  "version": "5.3.1",
+  "notes": "Butonul Șterge din ferestrele de confirmare se vede din nou, cu text roșu, și fără a trece cu mouse-ul peste el.\nAspect nou al ferestrei: meniul lateral din sticlă translucidă, cu soldul casei și evoluția lui pe ultimele 14 zile, butoane mai clare și ferestre cu colțuri sobre.\nÎn De rezolvat, Detalii deschide cazul într-o fereastră separată, cu toate informațiile și acțiunile lui.\nRapoarte: Salvează PDF deschide fereastra de salvare și scrie fișierul ales. Exportul CSV din Registru funcționează din nou.\nRegistrul de casă în PDF are un aspect mai curat: linii fine, totaluri aliniate și numărul paginii în subsol.\nCăutarea Ctrl+K se deschide fără întârziere și poate căuta separat în comenzi sau în înregistrări.\nCâmpul de perioadă din Registru și calendarul lui funcționează corect; meniurile și calendarul se deschid din butonul apăsat.\nNotificările apar din sticlă deschisă, cu o animație discretă; panoul de semnare are detaliile documentului grupate mai clar.",
+  "download_url": "https://github.com/cosminalex61/registru-casa/releases/download/v5.3.1/RegistruCasa.zip",
+  "sha256": "7686ff9ddc1db5ad4f2ad949317baaaac4e1bab1d9ff085fe878ff8d0f1d3771",
   "mandatory": false
 }
