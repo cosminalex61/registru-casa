@@ -1,7 +1,7 @@
 {
-  "version": "5.3.2",
-  "notes": "Notificările apar sus, în dreapta, sub bara de căutare, fără să acopere totalurile din Registru sau butoanele de jos ale ferestrelor.\nDupă o actualizare, fereastra Ce e nou arată toate versiunile apărute de la cea folosită anterior, nu doar ultima.\nButoanele de confirmare (de exemplu Trimite la e-mail) se văd din nou: sunt albe, cu text normal, în toate ferestrele.\nButonul Șterge din ferestrele de confirmare se vede din nou, cu text roșu, și fără a trece cu mouse-ul peste el.\nAspect nou al ferestrei: meniul lateral din sticlă translucidă, cu soldul casei și evoluția lui pe ultimele 14 zile, butoane mai clare și ferestre cu colțuri sobre.\nÎn De rezolvat, Detalii deschide cazul într-o fereastră separată, cu toate informațiile și acțiunile lui.\nRapoarte: Salvează PDF deschide fereastra de salvare și scrie fișierul ales. Exportul CSV din Registru funcționează din nou.\nRegistrul de casă în PDF are un aspect mai curat: linii fine, totaluri aliniate și numărul paginii în subsol.\nCăutarea Ctrl+K se deschide fără întârziere și poate căuta separat în comenzi sau în înregistrări.\nCâmpul de perioadă din Registru și calendarul lui funcționează corect; meniurile și calendarul se deschid din butonul apăsat.\nNotificările apar din sticlă deschisă, cu o animație discretă; panoul de semnare are detaliile documentului grupate mai clar.",
-  "download_url": "https://github.com/cosminalex61/registru-casa/releases/download/v5.3.2/RegistruCasa.zip",
-  "sha256": "6db69af7c31e0ee5937b48ab4357699831dcd548632c6e75f7f4bc2dca2edd93",
+  "version": "5.3.3",
+  "notes": "În Situație, perioada rămâne la vedere într-un antet translucid când derulezi.\nCăutarea după CUI completează și adresa, telefonul și e-mailul, când sunt disponibile.\nFiltrele din Arhivă, Borderouri, Facturi și Registru au dimensiuni aliniate, iar căutările au un singur contur la selectare.\nAnteturile, calendarele și detaliile documentelor au fost armonizate, iar Insolvență încarcă datele la cerere.\nÎn Registru, Enter nu mai salvează repetat aceeași operațiune. În exportul PDF, data și contul de casă sunt aliniate.",
+  "download_url": "https://github.com/cosminalex61/registru-casa/releases/download/v5.3.3/RegistruCasa.zip",
+  "sha256": "db65ed0aa07da35e15785c0c71cd12d500fdca0c1c0e73f940cc4368f8d32725",
   "mandatory": false
 }
