@@ -1,7 +1,7 @@
 {
-  "version": "5.3.3",
-  "notes": "În Situație, perioada rămâne la vedere într-un antet translucid când derulezi.\nCăutarea după CUI completează și adresa, telefonul și e-mailul, când sunt disponibile.\nFiltrele din Arhivă, Borderouri, Facturi și Registru au dimensiuni aliniate, iar căutările au un singur contur la selectare.\nAnteturile, calendarele și detaliile documentelor au fost armonizate, iar Insolvență încarcă datele la cerere.\nÎn Registru, Enter nu mai salvează repetat aceeași operațiune. În exportul PDF, data și contul de casă sunt aliniate.",
-  "download_url": "https://github.com/cosminalex61/registru-casa/releases/download/v5.3.3/RegistruCasa.zip",
-  "sha256": "db65ed0aa07da35e15785c0c71cd12d500fdca0c1c0e73f940cc4368f8d32725",
+  "version": "5.3.4",
+  "notes": "În Borderouri și Arhivă, documentele sunt grupate în dosare; un dosar deschis filtrează lista.\nLângă versiune, în meniul lateral și în Administrare › Actualizare, se vede data actualizării.\nAjustări de aspect și de mișcare în paginile cu liste și în anteturi.",
+  "download_url": "https://github.com/cosminalex61/registru-casa/releases/download/v5.3.4/RegistruCasa.zip",
+  "sha256": "35bb41eb42d84aec38f3ce79ea6e7ebb596ee3ef945eb258ac73dc4072a37626",
   "mandatory": false
 }
