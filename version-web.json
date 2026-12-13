@@ -1,7 +1,7 @@
 {
-  "version": "5.3.4",
-  "notes": "În Borderouri și Arhivă, documentele sunt grupate în dosare; un dosar deschis filtrează lista.\nLângă versiune, în meniul lateral și în Administrare › Actualizare, se vede data actualizării.\nAjustări de aspect și de mișcare în paginile cu liste și în anteturi.",
-  "download_url": "https://github.com/cosminalex61/registru-casa/releases/download/v5.3.4/RegistruCasa.zip",
-  "sha256": "35bb41eb42d84aec38f3ce79ea6e7ebb596ee3ef945eb258ac73dc4072a37626",
+  "version": "5.3.5",
+  "notes": "Facturi emise are aceeași așezare ca Facturi: filtrele și căutarea pe un rând, totalurile jos.\nCalendarul de perioadă și selectorul de dată au fost redesenate; dialogul de plată are suma și data pe același rând.\nMeniuri, notificări și sugestii la trecerea cu mouse-ul au un aspect nou; ștergerile se confirmă ținând apăsat butonul.\nÎn Situație apare graficul De la sold la sold; în Facturi, istoricul plăților și scadența sunt mai ușor de citit.\nComutatoarele Total pe zi și Factura are bon fiscal arată din nou ca înainte; meniul lateral compactat este aliniat.\nDupă o actualizare, proprietarul primește automat și o copie a bazei de date.\nMesajul „Se generează PDF…” se închide dacă renunți la generare.",
+  "download_url": "https://github.com/cosminalex61/registru-casa/releases/download/v5.3.5/RegistruCasa.zip",
+  "sha256": "17f13620b74ccbd062fe084088339c4f0c9481f0de0f7dcb9d8c19d048d3a241",
   "mandatory": false
 }
