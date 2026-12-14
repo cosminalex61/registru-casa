@@ -1,7 +1,7 @@
 {
-  "version": "5.3.5",
-  "notes": "Facturi emise are aceeași așezare ca Facturi: filtrele și căutarea pe un rând, totalurile jos.\nCalendarul de perioadă și selectorul de dată au fost redesenate; dialogul de plată are suma și data pe același rând.\nMeniuri, notificări și sugestii la trecerea cu mouse-ul au un aspect nou; ștergerile se confirmă ținând apăsat butonul.\nÎn Situație apare graficul De la sold la sold; în Facturi, istoricul plăților și scadența sunt mai ușor de citit.\nComutatoarele Total pe zi și Factura are bon fiscal arată din nou ca înainte; meniul lateral compactat este aliniat.\nDupă o actualizare, proprietarul primește automat și o copie a bazei de date.\nMesajul „Se generează PDF…” se închide dacă renunți la generare.",
-  "download_url": "https://github.com/cosminalex61/registru-casa/releases/download/v5.3.5/RegistruCasa.zip",
-  "sha256": "17f13620b74ccbd062fe084088339c4f0c9481f0de0f7dcb9d8c19d048d3a241",
+  "version": "5.3.6",
+  "notes": "Paginile se deschid printr-o singură estompare, după ce s-au încărcat: conținutul nu mai sare pe ecran.\nAspect mai calm: bara de sus fără linie de separare, pagina Azi pe alb, butoane și carduri cu umbre fine.\nSoldul casei se vede în meniul lateral și pe ecranele mai mici; căutarea, firma și utilizatorul au un aspect gravat.\nÎn calendarul de interval, zilele alese formează o bandă continuă; în Registru, zilele alternează discret.\nNumerele de document au un font mai clar, iar peste tabele apare o singură sugestie la trecerea cu mouse-ul.\nPe ecranele mici, De rezolvat arată întâi sarcinile; filtrele din Facturi și dosarele din Borderouri sunt mai compacte.",
+  "download_url": "https://github.com/cosminalex61/registru-casa/releases/download/v5.3.6/RegistruCasa.zip",
+  "sha256": "5e4904975a257a8b60f99851bff4fcfe1970158dd1ee233878f54433fc61e2a4",
   "mandatory": false
 }
