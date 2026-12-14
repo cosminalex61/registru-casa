@@ -1,7 +1,7 @@
 {
-  "version": "5.3.6",
-  "notes": "Paginile se deschid printr-o singură estompare, după ce s-au încărcat: conținutul nu mai sare pe ecran.\nAspect mai calm: bara de sus fără linie de separare, pagina Azi pe alb, butoane și carduri cu umbre fine.\nSoldul casei se vede în meniul lateral și pe ecranele mai mici; căutarea, firma și utilizatorul au un aspect gravat.\nÎn calendarul de interval, zilele alese formează o bandă continuă; în Registru, zilele alternează discret.\nNumerele de document au un font mai clar, iar peste tabele apare o singură sugestie la trecerea cu mouse-ul.\nPe ecranele mici, De rezolvat arată întâi sarcinile; filtrele din Facturi și dosarele din Borderouri sunt mai compacte.",
-  "download_url": "https://github.com/cosminalex61/registru-casa/releases/download/v5.3.6/RegistruCasa.zip",
-  "sha256": "5e4904975a257a8b60f99851bff4fcfe1970158dd1ee233878f54433fc61e2a4",
+  "version": "5.3.7",
+  "notes": "Facturi are jos o bandă cu De plată, Restante, Plătit luna aceasta și Scadente în 30 de zile, cu evoluția fiecărei sume.\nButonul Filtru din Facturi permite alegerea criteriilor prin bifare: întârziere, scadență, mod de plată, luna facturii și furnizor.\nTabelele au o grilă fină, iar fiecare coloană are o iconiță în antet; lățimile coloanelor se potrivesc automat.\nMeniul lateral este mai îngust, are o nuanță verde discretă, iar pe ecranele sub 1080p soldul casei nu mai ocupă loc în el.\nFactura selectată rămâne la vedere deasupra panoului de detalii.\nPe ecranele mici aplicația pornește micșorată la 85–90%, până când alegeți alt zoom; Facturi și Facturi emise lasă mai mult loc pentru furnizor și client.",
+  "download_url": "https://github.com/cosminalex61/registru-casa/releases/download/v5.3.7/RegistruCasa.zip",
+  "sha256": "8873d37e4fa366acdb1c4646b5eeaa442d5da40ae9ee5072a545b75d4768cfc2",
   "mandatory": false
 }
