@@ -1,7 +1,7 @@
 {
-  "version": "5.3.7",
-  "notes": "Facturi are jos o bandă cu De plată, Restante, Plătit luna aceasta și Scadente în 30 de zile, cu evoluția fiecărei sume.\nButonul Filtru din Facturi permite alegerea criteriilor prin bifare: întârziere, scadență, mod de plată, luna facturii și furnizor.\nTabelele au o grilă fină, iar fiecare coloană are o iconiță în antet; lățimile coloanelor se potrivesc automat.\nMeniul lateral este mai îngust, are o nuanță verde discretă, iar pe ecranele sub 1080p soldul casei nu mai ocupă loc în el.\nFactura selectată rămâne la vedere deasupra panoului de detalii.\nPe ecranele mici aplicația pornește micșorată la 85–90%, până când alegeți alt zoom; Facturi și Facturi emise lasă mai mult loc pentru furnizor și client.",
-  "download_url": "https://github.com/cosminalex61/registru-casa/releases/download/v5.3.7/RegistruCasa.zip",
-  "sha256": "8873d37e4fa366acdb1c4646b5eeaa442d5da40ae9ee5072a545b75d4768cfc2",
+  "version": "5.3.8",
+  "notes": "Trimite pe e-mail: aspect mai simplu, șabloane care rețin și destinatarii, contul Gmail afișat lângă butoane și o confirmare dacă închideți un mesaj modificat.\nButonul Trimite este activ doar cu un destinatar ales, arată progresul trimiterii și confirmă la final; Ctrl+Enter creează ciorna.\nTabelele au rânduri de 36 px, antete mai scunde și aceeași margine laterală pe toate paginile; Centralizator, Arhivă și Rapoarte folosesc toată lățimea.\nAzi: cardul de scadențe are titlul potrivit conținutului, cele două carduri au aceeași înălțime, iar graficul lipsește când soldul nu s-a schimbat.\nBorderouri, Parteneri, Situație, Facturi și Facturi emise: titluri fără repetări, date lipsă semnalate printr-un punct, colțuri uniforme, numere pe un singur rând.\nÎn browser, aplicația ocupă corect înălțimea ferestrei la zoom micșorat; în modul întunecat, scadențele din Facturi au contrast mai bun.",
+  "download_url": "https://github.com/cosminalex61/registru-casa/releases/download/v5.3.8/RegistruCasa.zip",
+  "sha256": "7d6974d7d87f7355422241aeb3e8ec110a1a265ab5245cfcc19351c5a89627fc",
   "mandatory": false
 }
