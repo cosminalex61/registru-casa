@@ -3,5 +3,5 @@
   "notes": "Trimite pe e-mail: aspect mai simplu, șabloane care rețin și destinatarii, contul Gmail afișat lângă butoane și o confirmare dacă închideți un mesaj modificat.\nButonul Trimite este activ doar cu un destinatar ales, arată progresul trimiterii și confirmă la final; Ctrl+Enter creează ciorna.\nTabelele au rânduri de 36 px, antete mai scunde și aceeași margine laterală pe toate paginile; Centralizator, Arhivă și Rapoarte folosesc toată lățimea.\nAzi: cardul de scadențe are titlul potrivit conținutului, cele două carduri au aceeași înălțime, iar graficul lipsește când soldul nu s-a schimbat.\nBorderouri, Parteneri, Situație, Facturi și Facturi emise: titluri fără repetări, date lipsă semnalate printr-un punct, colțuri uniforme, numere pe un singur rând.\nÎn browser, aplicația ocupă corect înălțimea ferestrei la zoom micșorat; în modul întunecat, scadențele din Facturi au contrast mai bun.",
   "download_url": "https://github.com/cosminalex61/registru-casa/releases/download/v5.3.8/RegistruCasa.zip",
   "sha256": "7d6974d7d87f7355422241aeb3e8ec110a1a265ab5245cfcc19351c5a89627fc",
-  "mandatory": false
+  "mandatory": true
 }
