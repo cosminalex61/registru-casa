@@ -1,7 +1,7 @@
 {
-  "version": "5.3.9",
-  "notes": "Căutarea după CUI este disponibilă direct în dialogurile din Lista parteneri, Facturi, Facturi emise și Borderouri, cu actualizarea listei de destinatari după salvare.\nRapoarte: Jurnalul de încasări Z include doar încasările din categoria Z, Sold la dată folosește o singură dată, iar previzualizarea, salvarea și arhivarea păstrează filtrele și parametrii aplicați.\nAzi și Situație: comparația perioadelor în curs folosește același interval de zile din luna anterioară, totalul scadențelor din Azi acoperă toate facturile scadente, iar graficele și valorile sunt mai compacte.\nFacturi, Facturi emise și Registru: căutare cu istoric de sesiune, scadențe cu explicații detaliate la trecerea cu mouse-ul și meniu contextual actualizat.\nSecțiune Despre în Administrare și documente legale (Termeni de utilizare, Confidențialitate și Licențe terțe) accesibile și din ecranul de autentificare.",
-  "download_url": "https://github.com/cosminalex61/registru-casa/releases/download/v5.3.9/RegistruCasa.zip",
-  "sha256": "2cbf59cceabfa2db8ad97531eddb50636103ccd8c2a940c57f3309e525a03aa4",
+  "version": "5.3.10",
+  "notes": "La prima pornire după actualizare, baza de date aflată lângă aplicație este preluată automat în folderul de date, cu verificare de integritate; originalul rămâne neatins.\nDocumentele și exporturile noi se salvează din nou în Documente\\Registru Casa, folderul deschis de scurtătura de pe Desktop.\nDocumentele generate în versiunile anterioare se deschid în continuare din Arhivă și din dialogurile de documente.",
+  "download_url": "https://github.com/cosminalex61/registru-casa/releases/download/v5.3.10/RegistruCasa.zip",
+  "sha256": "54120598341e80f9502e8bb5e4ef0f5537ee821bb68f883a9953f3cc05ca3f34",
   "mandatory": false
 }
