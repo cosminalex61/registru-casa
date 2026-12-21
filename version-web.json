@@ -1,7 +1,7 @@
 {
-  "version": "5.3.10",
-  "notes": "La prima pornire după actualizare, baza de date aflată lângă aplicație este preluată automat în folderul de date, cu verificare de integritate; originalul rămâne neatins.\nDocumentele și exporturile noi se salvează din nou în Documente\\Registru Casa, folderul deschis de scurtătura de pe Desktop.\nDocumentele generate în versiunile anterioare se deschid în continuare din Arhivă și din dialogurile de documente.",
-  "download_url": "https://github.com/cosminalex61/registru-casa/releases/download/v5.3.10/RegistruCasa.zip",
-  "sha256": "54120598341e80f9502e8bb5e4ef0f5537ee821bb68f883a9953f3cc05ca3f34",
+  "version": "5.3.11",
+  "notes": "Aplicația pornește mereu în fereastra ei. Dacă fereastra nu se deschide din prima, pornirea se reia automat, fără mesaj.\nEcranul de autentificare este mai simplu și mai ușor de citit; fereastra se închide din X-ul din colț.\nIconiță nouă a aplicației, cu semnele plus și minus vizibile și la dimensiuni mici, în variantă deschisă și închisă.\nIconițele din meniu și de pe butoane au fost redesenate, cu animații scurte la trecerea cu mouse-ul.",
+  "download_url": "https://github.com/cosminalex61/registru-casa/releases/download/v5.3.11/RegistruCasa.zip",
+  "sha256": "2fcc20eb9228690a912024b90efc3d2bab192564efe384b4ec499fbde23a117f",
   "mandatory": false
 }
