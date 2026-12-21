@@ -1,7 +1,7 @@
 {
-  "version": "5.3.11",
-  "notes": "Aplicația pornește mereu în fereastra ei. Dacă fereastra nu se deschide din prima, pornirea se reia automat, fără mesaj.\nEcranul de autentificare este mai simplu și mai ușor de citit; fereastra se închide din X-ul din colț.\nIconiță nouă a aplicației, cu semnele plus și minus vizibile și la dimensiuni mici, în variantă deschisă și închisă.\nIconițele din meniu și de pe butoane au fost redesenate, cu animații scurte la trecerea cu mouse-ul.",
-  "download_url": "https://github.com/cosminalex61/registru-casa/releases/download/v5.3.11/RegistruCasa.zip",
-  "sha256": "2fcc20eb9228690a912024b90efc3d2bab192564efe384b4ec499fbde23a117f",
+  "version": "5.3.12",
+  "notes": "Rapoarte: tabelul se derulează până la ultimul rând, iar totalul rămâne vizibil jos.\nFacturi și Facturi emise încap corect și pe ecrane cu înălțime mică.\nIconița aplicației se afișează corect în fereastra de actualizare, începând cu următoarea versiune.",
+  "download_url": "https://github.com/cosminalex61/registru-casa/releases/download/v5.3.12/RegistruCasa.zip",
+  "sha256": "c3b3689a93900dadc0b8fb7ea53a1176d89ae20387cae0717812e318aa750df2",
   "mandatory": false
 }
