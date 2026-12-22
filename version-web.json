@@ -1,7 +1,7 @@
 {
-  "version": "5.3.12",
-  "notes": "Rapoarte: tabelul se derulează până la ultimul rând, iar totalul rămâne vizibil jos.\nFacturi și Facturi emise încap corect și pe ecrane cu înălțime mică.\nIconița aplicației se afișează corect în fereastra de actualizare, începând cu următoarea versiune.",
-  "download_url": "https://github.com/cosminalex61/registru-casa/releases/download/v5.3.12/RegistruCasa.zip",
-  "sha256": "c3b3689a93900dadc0b8fb7ea53a1176d89ae20387cae0717812e318aa750df2",
+  "version": "5.4.0",
+  "notes": "Aspect nou, unitar pe toate paginile: butoane și câmpuri identice, text mai închis la culoare, temă închisă refăcută, meniu lateral mai îngust. Verdele marchează doar pagina selectată.\nLista parteneri: partenerii scriși de două ori se pot uni. Aplicația propune dublurile, arată ce se mută, iar unirea se poate anula.\nAvertizări la introducere, înainte de salvare, pentru dubluri și valori neobișnuite. Operațiunile corecte se pot salva în continuare.\nArhivă: documentele generate înaintea unei corecții sunt marcate, ca să știți ce trebuie regenerat.\nExplicații: săgeata din câmp arată explicațiile folosite recent, fără să tastați.\nSituație: calculul perioadei apare sus, iar un singur grafic arată soldul real și cel estimat, lângă plățile scadente.\nAzi și De rezolvat: carduri așezate după conținut; cazurile de același fel sunt grupate.\nCalendarul de perioadă și filtrele se deschid mai repede. Listele de borderouri și documente se încarcă mai repede.\nCorectat: redenumirea unui partener cu un nume deja existent anunța succes fără să schimbe nimic.",
+  "download_url": "https://github.com/cosminalex61/registru-casa/releases/download/v5.4.0/RegistruCasa.zip",
+  "sha256": "62b50a0f97a04d51c3661c8c93f2cf587ae00f5628ed9d8958dd0cd81a448994",
   "mandatory": false
 }
