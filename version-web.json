@@ -1,7 +1,7 @@
 {
-  "version": "5.4.0",
-  "notes": "Aspect nou, unitar pe toate paginile: butoane și câmpuri identice, text mai închis la culoare, temă închisă refăcută, meniu lateral mai îngust. Verdele marchează doar pagina selectată.\nLista parteneri: partenerii scriși de două ori se pot uni. Aplicația propune dublurile, arată ce se mută, iar unirea se poate anula.\nAvertizări la introducere, înainte de salvare, pentru dubluri și valori neobișnuite. Operațiunile corecte se pot salva în continuare.\nArhivă: documentele generate înaintea unei corecții sunt marcate, ca să știți ce trebuie regenerat.\nExplicații: săgeata din câmp arată explicațiile folosite recent, fără să tastați.\nSituație: calculul perioadei apare sus, iar un singur grafic arată soldul real și cel estimat, lângă plățile scadente.\nAzi și De rezolvat: carduri așezate după conținut; cazurile de același fel sunt grupate.\nCalendarul de perioadă și filtrele se deschid mai repede. Listele de borderouri și documente se încarcă mai repede.\nCorectat: redenumirea unui partener cu un nume deja existent anunța succes fără să schimbe nimic.",
-  "download_url": "https://github.com/cosminalex61/registru-casa/releases/download/v5.4.0/RegistruCasa.zip",
-  "sha256": "62b50a0f97a04d51c3661c8c93f2cf587ae00f5628ed9d8958dd0cd81a448994",
+  "version": "5.4.1",
+  "notes": "Aplicația se deschide corect după actualizare și când conexiunea la internet este lentă.\nFereastră nouă de actualizare: apare în față și rămâne pe ecran până se deschide versiunea nouă.\nLa o conexiune lentă actualizarea se poate amâna: descărcarea continuă în fundal, iar versiunea se instalează la următoarea pornire.\nDacă actualizarea nu reușește, aplicația se deschide cu versiunea instalată.\nDe rezolvat: în carduri, starea și suma stau în dreapta, iar butoanele au rândul lor.\nTotalurile de jos sunt din sticlă pe toate paginile: rândurile se văd estompat prin ele.",
+  "download_url": "https://github.com/cosminalex61/registru-casa/releases/download/v5.4.1/RegistruCasa.zip",
+  "sha256": "f12b7971f642ee19621d00ef2d05fb8c027cc186a7b5355f5b4e5090aa6fb403",
   "mandatory": false
 }
