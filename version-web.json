@@ -1,7 +1,7 @@
 {
-  "version": "5.4.1",
-  "notes": "Aplicația se deschide corect după actualizare și când conexiunea la internet este lentă.\nFereastră nouă de actualizare: apare în față și rămâne pe ecran până se deschide versiunea nouă.\nLa o conexiune lentă actualizarea se poate amâna: descărcarea continuă în fundal, iar versiunea se instalează la următoarea pornire.\nDacă actualizarea nu reușește, aplicația se deschide cu versiunea instalată.\nDe rezolvat: în carduri, starea și suma stau în dreapta, iar butoanele au rândul lor.\nTotalurile de jos sunt din sticlă pe toate paginile: rândurile se văd estompat prin ele.",
-  "download_url": "https://github.com/cosminalex61/registru-casa/releases/download/v5.4.1/RegistruCasa.zip",
-  "sha256": "f12b7971f642ee19621d00ef2d05fb8c027cc186a7b5355f5b4e5090aa6fb403",
+  "version": "5.5.0",
+  "notes": "Aplicația se deschide direct în Azi. Tabelele, ferestrele și barele de lucru au același aspect pe toate paginile, cu fond alb în tema deschisă.\nTabele: butonul „Tabel” alege coloanele, ordinea, înălțimea rândurilor și gruparea; coloanele umplu mereu zona.\nFacturi, Registru și Borderouri: la modificarea sau ștergerea unei plăți legate se arată ce se schimbă. Plățile dintr-un borderou trimis și lunile închise sunt semnalate separat.\nFacturi: istoricul modificărilor pentru facturi și plăți.\nBorderouri: din fiecare poziție se deschide direct factura, plata sau operațiunea din Registru. PDF-ul se generează mai repede.\nDocumente: „Pagina 1 din N” în subsol și loc rezervat pentru semnătură. La registru, semnătura este la finalul documentului, iar fereastra de semnare se deschide acolo.\nTrimite pe e-mail: fereastră nouă, cu atașamentele grupate; detaliile mesajului trimis se văd în Arhivă.\nCalendar: activitatea zilei apare într-un tabel, pe categorii.\nModul opțional Bancă (conturi, mișcări și extrase), oprit implicit; se activează din Administrare, Setări firmă.",
+  "download_url": "https://github.com/cosminalex61/registru-casa/releases/download/v5.5.0/RegistruCasa.zip",
+  "sha256": "508c92c97e3e5e18d08d42afc147045ae7d68306444cf0d662fff6ac98bf00a6",
   "mandatory": false
 }
