@@ -1,7 +1,7 @@
 {
-  "version": "5.7.0",
-  "notes": "Factura deschisă are o așezare nouă: restul de plată, scadența și butoanele „Plată nouă” și „Din Registru” rămân la vedere.\nFișa partenerului: suma datorată, facturile neachitate, ultimele achitate, datele de contact și butonul „Factură nouă”.\nIstoricul modificărilor și Jurnalul din Administrare sunt grupate pe zile, cu valoarea veche lângă cea nouă. Jurnalul se poate căuta după sumă sau dată.\nJurnalul înregistrează și reglările de sold ale furnizorilor, numărările casei și anulările de borderouri.\nRegistru și Facturi: după o ștergere, butonul „Anulează” apare chiar în locul rândului șters.\nAzi: soldul casei se citește zi cu zi pe grafic. Situație: împărțirea plăților pe categorii; un clic deschide operațiunile.\nTema deschisă sau închisă se păstrează separat pentru fiecare utilizator.\nAceeași plată introdusă a doua oară pe o factură cere confirmare. Borderourile din luni închise nu se mai pot anula sau șterge.\nCopii de siguranță: ultimele 5 copii de fiecare tip se păstrează oricât de vechi ar fi. Descărcarea copiilor cere dreptul de acces la setări.\nAplicația răspunde mai repede la date multe. Iconiță nouă și corecturi de aliniere în Rapoarte, Borderouri și Administrare.",
-  "download_url": "https://github.com/cosminalex61/registru-casa/releases/download/v5.7.0/RegistruCasa.zip",
-  "sha256": "0822135e2aabf30cf5710a23de3af217e113d9455957d1b3c07087af350b0428",
+  "version": "5.7.1",
+  "notes": "„Pregătește borderourile”: suma și numărul de poziții apar la fiecare tip, datele se văd întregi, iar un tip fără înregistrări nu se mai poate bifa.\nÎnchidere lună: starea lunii și verificările apar împreună, cu un lacăt care se închide după salvare. Aceeași fereastră se deschide din Registru și din Administrare.\nEtichetele de la trecerea mouse-ului apar numai la butoanele cu iconiță și la textele care nu încap.",
+  "download_url": "https://github.com/cosminalex61/registru-casa/releases/download/v5.7.1/RegistruCasa.zip",
+  "sha256": "ccdf9d9f2fb08f52ae6ed3aa60509f78ccf46d421ff6f259275af3d6cde7ce33",
   "mandatory": false
 }
